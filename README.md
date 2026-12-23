@@ -1,2 +1,2 @@
 # Inversor-SPWM-modulacion-Bipolar-
-Codigo(CCS C compiler)Inversor SPWM modulacion Bipolar con variacion de la amplitud y la frecuencia (DSPIC30F2010)
+Código(CCS C compiler 5.115)Inversor SPWM modulación Bipolar de un puente H con variación de la amplitud y la frecuencia (DSPIC30F2010)
